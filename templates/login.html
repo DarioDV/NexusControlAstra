@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="csrf" content="{{ csrf }}">
+<link rel="apple-touch-icon" href="/static/apple.png">
+<link rel="stylesheet" href="/static/css/style.css">
+<title>NEXUS // CONTROL</title></head><body class="login"><form id="pair" data-pending="{{ 1 if pending else 0 }}"><h1><img src="/static/logo.svg" alt="">NEXUS <b>//</b> CONTROL</h1><h2>Associa dispositivo</h2><p>Inserisci il PIN a 6 cifre mostrato sul PC.</p><input aria-label="PIN" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="off" placeholder="000000" required><button>Connetti al PC</button><p id="message" role="status">Il PIN è valido per 5 minuti.</p></form><script src="/static/js/dashboard.js?v=3"></script></body></html>

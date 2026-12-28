@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="csrf" content="{{ csrf }}">
+<link rel="apple-touch-icon" href="/static/apple.png">
+<link rel="stylesheet" href="/static/css/style.css?v=3">
+<title>NEXUS // CONTROL</title></head><body><main id="deck">
+<header><h1><img src="/static/logo.svg" alt="">NEXUS <b>//</b> CONTROL</h1><div class="status"><span id="state">Connessione…</span> <span id="host"></span></div><div class="clock"><time id="clock"></time><small id="date"></small></div></header>
+<div class="cards"><section class="cpu"><div class="row"><i style="background-image:url(/static/icons/cpu.svg)"></i>CPU<strong id="cpu">N/D</strong></div>
+<div class="track"><div id="cpuBar"></div></div>
+<div class="model" id="cpuName">N/D</div>
+<small id="cpuInfo">N/D</small>
+<div class="thermal"><i style="background-image:url(/static/icons/thermometer.svg)"></i>Temperatura <b id="cpuTemp">N/D</b></div></section>
+<section class="gpu"><div class="row"><i style="background-image:url(/static/icons/gpu.svg)"></i>GPU<strong id="gpu">N/D</strong></div>
+<div class="track"><div id="gpuBar"></div></div>
+<div class="model" id="gpuName">N/D</div>
+<small id="gpuInfo">N/D</small>
+<div class="thermal"><i style="background-image:url(/static/icons/thermometer.svg)"></i>Temperatura <b id="gpuTemp">N/D</b></div></section>
+<section class="ram"><div class="row"><i style="background-image:url(/static/icons/ram.svg)"></i>RAM<strong id="ram">N/D</strong></div>
+<div class="track"><div id="ramBar"></div></div>
+<div class="model" id="memory">N/D</div>
+<small id="ramInfo">N/D</small>
+<div class="thermal"><i style="background-image:url(/static/icons/thermometer.svg)"></i>Temperatura <b id="ramTemp">N/D</b></div></section></div>
+<div class="strip"><i style="background-image:url(/static/icons/net.svg)"></i>RETE <span id="down"></span><span id="up"></span><em></em><i style="background-image:url(/static/icons/disk.svg)"></i>DISCO C: <span id="disk"></span></div>
+<nav id="tabs"></nav><div id="keys"></div>
+</main><aside id="toast" role="status"></aside><script src="/static/js/dashboard.js?v=3"></script></body></html>

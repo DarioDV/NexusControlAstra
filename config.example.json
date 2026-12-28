@@ -1,0 +1,345 @@
+{
+  "host": "auto",
+  "port": 5050,
+  "interval": 5,
+  "columns": 3,
+  "cpu_wmi": false,
+  "https": true,
+  "theme": {
+    "background": "#080D16",
+    "panel": "#101B2B",
+    "accent": "#00E5FF",
+    "text": "#E8F1FA"
+  },
+  "profiles": [
+    {
+      "id": "home",
+      "name": "Home",
+      "buttons": [
+        {
+          "id": "home-browser",
+          "name": "Browser",
+          "type": "url",
+          "url": "https://www.google.com/",
+          "icon": "browser.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "home-folder",
+          "name": "Esplora file",
+          "type": "application",
+          "path": "explorer.exe",
+          "args": [],
+          "detect": "folder",
+          "icon": "folder.svg",
+          "color": "#FFB862",
+          "enabled": true
+        },
+        {
+          "id": "home-calc",
+          "name": "Calcolatrice",
+          "type": "application",
+          "path": "calc.exe",
+          "args": [],
+          "detect": "calc",
+          "icon": "calc.svg",
+          "color": "#AF85FF",
+          "enabled": true
+        },
+        {
+          "id": "home-note",
+          "name": "Blocco note",
+          "type": "application",
+          "path": "notepad.exe",
+          "args": [],
+          "detect": "note",
+          "icon": "note.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "home-screenshot",
+          "name": "Screenshot",
+          "type": "media",
+          "action": "screenshot",
+          "icon": "screenshot.svg",
+          "color": "#51E4B3",
+          "enabled": true
+        },
+        {
+          "id": "home-lock",
+          "name": "Blocca PC",
+          "type": "media",
+          "action": "lock",
+          "icon": "lock.svg",
+          "color": "#FF617D",
+          "enabled": true
+        },
+        {
+          "id": "home-volume_up",
+          "name": "Volume +",
+          "type": "media",
+          "action": "volume_up",
+          "icon": "volume_up.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "home-volume_down",
+          "name": "Volume −",
+          "type": "media",
+          "action": "volume_down",
+          "icon": "volume_down.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "home-mute",
+          "name": "Mute",
+          "type": "media",
+          "action": "mute",
+          "icon": "mute.svg",
+          "color": "#FF617D",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "buttons": [
+        {
+          "id": "gaming-steam",
+          "name": "Steam",
+          "type": "application",
+          "path": "steam.exe",
+          "args": [],
+          "detect": "steam",
+          "icon": "steam.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "gaming-epic",
+          "name": "Epic Games",
+          "type": "application",
+          "path": "EpicGamesLauncher.exe",
+          "args": [],
+          "detect": "epic",
+          "icon": "epic.svg",
+          "color": "#AF85FF",
+          "enabled": true
+        },
+        {
+          "id": "gaming-amazon",
+          "name": "Amazon Games",
+          "type": "application",
+          "path": "Amazon Games.exe",
+          "args": [],
+          "detect": "amazon",
+          "icon": "amazon.svg",
+          "color": "#FFB862",
+          "enabled": true
+        },
+        {
+          "id": "gaming-cyberpunk",
+          "name": "Cyberpunk 2077",
+          "type": "application",
+          "path": "Cyberpunk2077.exe",
+          "args": [],
+          "detect": "cyberpunk",
+          "icon": "cyberpunk.svg",
+          "color": "#FFB862",
+          "enabled": true
+        },
+        {
+          "id": "gaming-discord",
+          "name": "Discord",
+          "type": "application",
+          "path": "Discord.exe",
+          "args": [],
+          "detect": "discord",
+          "icon": "discord.svg",
+          "color": "#AF85FF",
+          "enabled": true
+        },
+        {
+          "id": "gaming-nvidia",
+          "name": "NVIDIA App",
+          "type": "application",
+          "path": "NVIDIA app.exe",
+          "args": [],
+          "detect": "nvidia",
+          "icon": "nvidia.svg",
+          "color": "#51E4B3",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "name": "Developer",
+      "buttons": [
+        {
+          "id": "developer-code",
+          "name": "VS Code",
+          "type": "application",
+          "path": "Code.exe",
+          "args": [],
+          "detect": "code",
+          "icon": "code.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "developer-dbeaver",
+          "name": "DBeaver",
+          "type": "application",
+          "path": "dbeaver.exe",
+          "args": [],
+          "detect": "dbeaver",
+          "icon": "dbeaver.svg",
+          "color": "#FFB862",
+          "enabled": true
+        },
+        {
+          "id": "developer-terminal",
+          "name": "Windows Terminal",
+          "type": "application",
+          "path": "wt.exe",
+          "args": [],
+          "detect": "terminal",
+          "icon": "terminal.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "developer-ubuntu",
+          "name": "Ubuntu WSL",
+          "type": "application",
+          "path": "wsl.exe",
+          "args": [
+            "-d",
+            "Ubuntu"
+          ],
+          "detect": "ubuntu",
+          "icon": "ubuntu.svg",
+          "color": "#FFB862",
+          "enabled": true
+        },
+        {
+          "id": "developer-powershell",
+          "name": "PowerShell",
+          "type": "application",
+          "path": "powershell.exe",
+          "args": [],
+          "detect": "powershell",
+          "icon": "powershell.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "developer-codex",
+          "name": "Codex CLI",
+          "type": "application",
+          "path": "codex.exe",
+          "args": [],
+          "detect": "codex",
+          "icon": "codex.svg",
+          "color": "#51E4B3",
+          "enabled": true
+        },
+        {
+          "id": "developer-github",
+          "name": "GitHub",
+          "type": "url",
+          "url": "https://github.com/",
+          "icon": "github.svg",
+          "color": "#AF85FF",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "multimedia",
+      "name": "Multimedia",
+      "buttons": [
+        {
+          "id": "multimedia-spotify",
+          "name": "Spotify",
+          "type": "application",
+          "path": "Spotify.exe",
+          "args": [],
+          "detect": "spotify",
+          "icon": "spotify.svg",
+          "color": "#51E4B3",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-youtube",
+          "name": "YouTube",
+          "type": "url",
+          "url": "https://www.youtube.com/",
+          "icon": "youtube.svg",
+          "color": "#FF617D",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-play",
+          "name": "Play / Pausa",
+          "type": "media",
+          "action": "play",
+          "icon": "play.svg",
+          "color": "#AF85FF",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-previous",
+          "name": "Precedente",
+          "type": "media",
+          "action": "previous",
+          "icon": "previous.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-next",
+          "name": "Successiva",
+          "type": "media",
+          "action": "next",
+          "icon": "next.svg",
+          "color": "#60ADFF",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-volume_up",
+          "name": "Volume +",
+          "type": "media",
+          "action": "volume_up",
+          "icon": "volume_up.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-volume_down",
+          "name": "Volume −",
+          "type": "media",
+          "action": "volume_down",
+          "icon": "volume_down.svg",
+          "color": "#00E5FF",
+          "enabled": true
+        },
+        {
+          "id": "multimedia-mute",
+          "name": "Mute audio",
+          "type": "media",
+          "action": "mute",
+          "icon": "mute.svg",
+          "color": "#FF617D",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

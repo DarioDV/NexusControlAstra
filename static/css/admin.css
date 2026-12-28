@@ -1,0 +1,18 @@
+main{max-width:1060px;margin:auto;padding:20px}
+header{height:80px;color:#00e5ff}
+h1{color:#e8f1fa}
+h2{font-size:18px;margin:26px 0 12px}
+button,input,select{padding:10px;margin:4px;max-width:100%}
+button:hover,button.active{border-color:#00e5ff;color:#00e5ff}
+#save,#add{background:#00e5ff;color:#081522;font-weight:700}
+#tools{position:sticky;top:0;background:#080d16;padding:8px 0;z-index:2}
+#msg{color:#ffcb78;white-space:pre-wrap}
+article,#settings,#profile{background:#101b2b;border:1px solid #263951;padding:12px;border-radius:12px;margin:10px 0}
+label{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:13px;color:#abc0d9;margin:6px}
+input,select{background:#080d16;margin:5px 0 0;color:#e8f1fa}
+input[type=color]{height:40px;width:78px;padding:3px}
+input[type=checkbox]{height:30px}
+.wide{width:45%}
+article img{width:36px;vertical-align:middle;margin:12px}
+article b{color:#ffcb78;font-size:13px}
+button.danger{color:#ff788a}
