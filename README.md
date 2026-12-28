@@ -5,7 +5,7 @@
 <h1 align="center">NEXUS // CONTROL</h1>
 
 <p align="center">
-  <strong>Il tuo iPad diventa il pannello di controllo del PC.</strong><br>
+  <strong>Dai una seconda vita al tuo vecchio iPad. Trasformalo nel pannello di controllo del PC.</strong><br>
   <code>Windows 11</code> · <code>Python 3.10+</code> · <code>Safari su iPad</code> · <code>HTTPS / TLS 1.2+</code>
 </p>
 
@@ -17,7 +17,13 @@
   <a href="#english">English</a>
 </p>
 
-Mentre giochi puoi controllare la temperatura della GPU e regolare il volume senza cambiare finestra sul PC. Nexus gira su Windows e mostra i comandi in Safari sulla tua rete privata.
+## Dal cassetto alla scrivania
+
+**Che cosa puoi fare con un iPad che funziona ancora, ma che non usi più?**
+
+Mettilo accanto alla tastiera. Mentre giochi puoi tenere d’occhio la temperatura della GPU, abbassare il volume o cambiare brano con un tocco. A fare il lavoro è il PC Windows. Sul vecchio iPad basta aprire Safari e collegarsi alla stessa rete privata.
+
+Lo scopo del progetto è allungare la vita dei dispositivi che abbiamo già e ridurre i rifiuti elettronici. Ecco perché la dashboard è leggera, usa risorse locali e si può usare senza installare un’app sull’iPad.
 
 ![Dashboard Nexus con sensori, profili e nove pulsanti touch](docs/dashboard-demo.png)
 
@@ -74,7 +80,7 @@ Al primo avvio Nexus genera i certificati nella cartella `secrets/`. Se la carte
 
 In Safari scegli **Condividi → Aggiungi alla schermata Home**. Apri l’icona in orizzontale. Safari e la web app possono avere cookie separati. Se hai già associato Safari, revoca la sessione prima di associare la web app.
 
-Il layout è pensato per iPad mini 2 con iOS 12.5.2 a 1024 × 768 o 1024 × 680 pixel CSS. La compatibilità con iOS 9.3.5 è un obiettivo secondario. Quando possibile usa un dispositivo aggiornato.
+Il layout è pensato per iPad mini 2 con iOS 12.5.2 a 1024 × 768 o 1024 × 680 pixel CSS. La compatibilità con iOS 9.3.5 è un obiettivo secondario. Installa gli aggiornamenti disponibili per il tuo modello e usa Nexus solo su una rete privata fidata.
 
 ### Firewall Windows
 
@@ -157,23 +163,12 @@ Usa solo una LAN privata fidata. Il server valida sottorete, Host, Origin e toke
 
 **La dashboard accetta solo HTTPS.** Il modulo TLS integrato usa TLS 1.2 o successivo e verifica la sottorete prima di inoltrare HTTP a Waitress su una porta temporanea locale. Il cookie è Secure. Nessun proxy esterno. L'editor rimane separato su HTTP solo su 127.0.0.1. L'indirizzo IP può essere riassegnato e non certifica l'identità di un dispositivo. Il PIN resta obbligatorio per l'associazione. Non esporre il servizio su Internet. Vedi [HTTPS locale](docs/HTTPS.md) e le [indicazioni di sicurezza Flask](https://flask.palletsprojects.com/en/stable/web-security/).
 
-### Risoluzione problemi
-
-- Installazione fallita con errore 10013 o nessuna distribuzione trovata. Verifica accesso a PyPI, versione di Python e restrizioni di rete. Riprova install.bat da PowerShell sul PC.
-- Connessione rifiutata. Verifica IP, porta, processo, firewall e isolamento della rete ospiti. Usa l'indirizzo numerico indicato dalla console.
-- Errore 403. Controlla indirizzo, origine e PIN. Ricarica la pagina dopo un riavvio. Dopo 429 attendi un minuto.
-- GPU N/D. Verifica driver NVIDIA e nvidia-ml-py, quindi riavvia. Singole metriche possono mancare.
-- Pulsante inattivo. Imposta il percorso assoluto nell'editor. Un avvio accettato non garantisce il completamento nel programma esterno. Le sessioni bloccate o elevate possono ignorare eventi multimediali.
-
-## Roadmap
-
-- [ ] Verificare rotazione, sospensione e apertura dalla Home su più iPad fisici.
-- [ ] Confrontare i consumi a riposo e con la dashboard visibile durante una partita.
-- [ ] Estendere il riconoscimento delle applicazioni installate dallo Store.
 
 ## English
 
-**Turn an iPad into a touch dashboard for your Windows PC.** Monitor hardware, launch configured apps and control media from Safari on your private network.
+**Give your old iPad a second life as a touch dashboard for your Windows PC.**
+
+Nexus aims to reduce electronic waste by giving older devices like the iPad mini 2 a new job on your desk. Windows does the heavy lifting, so you can put the iPad next to your keyboard and use Safari to monitor hardware, launch apps and control music without installing an iPad app.
 
 1. Install 64-bit Python 3.10 or later on Windows 11. Make sure OpenSSL is available for certificate generation. Run `install.bat` as a regular user.
 2. Run `start.bat` and keep the console open. Connect the iPad to the same private subnet and open the HTTPS address shown on the PC.
